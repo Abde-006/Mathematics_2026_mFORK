@@ -1,8 +1,8 @@
 # Solution 1 - Recognizing Curves from Canonical Form
 
-## Problem statement
+## Restatement of the problem
 
-Recognize the curves
+Given the curves
 
 $$
 x^2+y^2=9,
@@ -20,7 +20,9 @@ $$
 \frac{x^2}{9}-\frac{y^2}{4}=1.
 $$
 
-For each equation, identify the curve and its principal features.
+For each equation, identify the curve and its principal features, explain which equation parts determine the type, and make a sketch of all four curves.
+
+## Worked solution
 
 ## Lettered quantities
 
@@ -99,6 +101,8 @@ Substituting $(3,0)$ into the hyperbola gives $9/9-0/4=1$. Substituting $(4,0)$ 
 ## Geometric interpretation
 
 The equal positive squared terms describe a circle, unequal positive squared terms describe an ellipse, one squared coordinate equal to a linear coordinate describes a parabola, and a difference of positive squared terms describes a hyperbola.
+
+![Sketches of the circle, ellipse, parabola, and hyperbola](figures/exercise_01_four_curves.svg)
 
 ## Final answer
 

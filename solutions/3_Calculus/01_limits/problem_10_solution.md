@@ -1,8 +1,8 @@
 # Problem 10. Continuity of a Piecewise Function
 
-## Problem statement
+## Restatement of the problem
 
-Find $a$ so that
+Given
 
 $$
 f(x)=
@@ -12,7 +12,9 @@ x^2-1,&x\ge2
 \end{cases}
 $$
 
-is continuous at $x=2$.
+find $a$ so that $f$ is continuous at $x=2$, and explicitly compare the left-hand limit, the right-hand limit, and the value $f(2)$.
+
+## Worked solution
 
 ## Named quantities
 

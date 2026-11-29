@@ -108,6 +108,8 @@ The first surface has horizontal radius $\sqrt c$, while the second surface has 
 
 For $z=x^2+y^2$, both vertical sections bend upward, so the surface curves the same way in every radial direction. For $z=x^2-y^2$, the two principal vertical sections bend in opposite directions, creating the saddle.
 
+![Qualitative sketches of the circular and hyperbolic paraboloids](figures/exercise_10_paraboloids.svg)
+
 ## Final answer
 
 - $z=x^2+y^2$ is a circular bowl with vertex $(0,0,0)$ and circular horizontal sections.

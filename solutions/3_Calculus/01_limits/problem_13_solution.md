@@ -1,6 +1,6 @@
 # Problem 13. Fundamental Trigonometric Limit
 
-## Problem statement
+## Restatement of the problem
 
 Using
 
@@ -8,13 +8,17 @@ $$
 \lim_{x\to0}\frac{\sin x}{x}=1,
 $$
 
-compute
+compute the following limits:
 
 $$
 \lim_{x\to0}\frac{\sin5x}{x},
 \qquad
 \lim_{x\to0}\frac{\sin2x}{\sin3x}.
 $$
+
+In each case, reduce the expression to the fundamental sine limit and compute its value.
+
+## Worked solution
 
 ## Named quantities
 

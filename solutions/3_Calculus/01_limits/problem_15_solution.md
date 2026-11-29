@@ -1,8 +1,22 @@
 # Problem 15. Observation Versus Proof
 
-## Problem statement
+## Restatement of the problem
 
-Choose one sequence and one function from this set. Observe them numerically and compare those observations with analytical results. Explain why finite calculations or a sketch do not prove a limit.
+Choose one sequence and one function from this set. For the sequence
+
+$$
+a_n=\frac{4n^2-3n+1}{2n^2+5n-7},
+$$
+
+calculate values for increasingly large $n$, including $n=10,100,1000$, whose values are approximately $1.5267,1.9372,1.9937$. For the function
+
+$$
+g(x)=\frac{x^2-4x+3}{x-3},
+$$
+
+prepare a table with $x$ approaching $3$ from the left and right, including $x=2.99,2.999,3.001,3.01$ and the corresponding values $g(x)=1.99,1.999,2.001,2.01$. Sketch both objects. Compare these observations with the analytical limits and explain why a finite number of calculations or a sketch does not prove that a limit exists.
+
+## Worked solution
 
 ## Named quantities
 
@@ -16,9 +30,9 @@ Choose one sequence and one function from this set. Observe them numerically and
 
 | $n$ | $a_n$ |
 |---:|---:|
-| $10$ | $1.7274$ |
-| $100$ | $1.9370$ |
-| $1000$ | $1.9937$ |
+| $10$ | $(400-30+1)/(200+50-7)=371/243\approx1.5267$ |
+| $100$ | $(40000-300+1)/(20000+500-7)=39701/20493\approx1.9372$ |
+| $1000$ | $(4000000-3000+1)/(2000000+5000-7)=3997001/2004993\approx1.9937$ |
 
 After division by $n^2$,
 
@@ -52,6 +66,8 @@ $$
 ## Sketch interpretation
 
 The sequence terms approach the horizontal level $y=2$. The graph of $g$ is the line $y=x-1$ with a hole at $(3,2)$, approached from both sides.
+
+![Sketch of the observed sequence and function behavior](figures/exercise_15_observation_vs_proof.svg)
 
 ## Verification
 

@@ -8,7 +8,7 @@ $$
 f(x)=(x^2+1)^3e^x,
 $$
 
-compute $f'(x)$ and factor the result.
+write down a differentiation plan before calculating—stating which rule applies to the whole expression and which rule applies to one of its factors—compute $f'(x)$, and organize the result by factoring out common factors.
 
 ## Named quantities
 

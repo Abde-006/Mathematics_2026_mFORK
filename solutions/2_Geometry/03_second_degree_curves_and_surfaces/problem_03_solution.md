@@ -1,14 +1,16 @@
 # Solution 3 - Ellipse
 
-## Problem statement
+## Restatement of the problem
 
-For
+Given
 
 $$
 \frac{x^2}{25}+\frac{y^2}{9}=1,
 $$
 
-find the semiaxis lengths, the coordinate-axis intercepts, and describe a sketch.
+find the semiaxis lengths and coordinate-axis intercepts, make a sketch of the ellipse, and explain along which axis it is more stretched.
+
+## Worked solution
 
 ## Lettered quantities
 
@@ -72,6 +74,8 @@ Substituting $(5,0)$ gives $25/25+0/9=1$. Substituting $(0,3)$ gives $0/25+9/9=1
 ## Geometric interpretation
 
 Because $a=5>b=3$, the ellipse is stretched farther along the $x$-axis. This appears in the larger denominator $25$ under $x^2$.
+
+![Ellipse with semiaxes 5 and 3](figures/exercise_03_ellipse.svg)
 
 ## Final answer
 

@@ -1,12 +1,16 @@
 # Problem 6. From a Sequence to a Function — Limit at Infinity
 
-## Problem statement
+## Restatement of the problem
 
-Compute
+Given
 
 $$
 \lim_{x\to\infty}\frac{3x^2-x+1}{5x^2+4x-2}.
 $$
+
+compute the limit and compare the method with Exercise 1. Explain what changes when the integer variable $n$ becomes the real variable $x$, and what stays the same.
+
+## Worked solution
 
 ## Named quantities
 

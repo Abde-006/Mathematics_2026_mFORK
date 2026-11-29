@@ -8,7 +8,7 @@ $$
 f(x)=x\sin x+\cos x,
 $$
 
-compute $f'(x)$, simplify, and evaluate $f'(0)$.
+compute $f'(x)$ and simplify the result. Then compute $f'(0)$ and interpret the direction of the tangent line at $x=0$.
 
 ## Named quantities
 
@@ -17,20 +17,12 @@ compute $f'(x)$, simplify, and evaluate $f'(0)$.
 
 ## Step 1 - Differentiate the product
 
-**Product rule.**
+**Product rule.** The derivative of a product $uv$ is $(uv)'=u'v+uv'$, which accounts for the rate of change of both factors. It applies to $x\sin x$ because $u=x$ and $v=\sin x$ both vary with $x$.
+
+**Trigonometric derivative (sine).** Because $\frac{d}{dx}(\sin x)=\cos x$ gives the instantaneous rate of change of $\sin x$, applying the product rule with $u'=1$ and $v'=\cos x$ gives
 
 $$
-(uv)'=u'v+uv'.
-$$
-
-**Trigonometric derivatives.**
-
-$$
-\frac d{dx}(\sin x)=\cos x.
-$$
-
-$$
-\frac d{dx}(x\sin x)
+\frac{d}{dx}(x\sin x)
 =(1)\sin x+x\cos x.
 $$
 
@@ -48,8 +40,10 @@ $$
 
 ## Step 3 - Evaluate at $x=0$
 
+The slope of the tangent line at $x=0$ is $m_0=f'(0)$:
+
 $$
-m_0=f'(0)=0\cdot\cos0=0.
+m_0=f'(0)=0\cdot\cos 0=0.
 $$
 
 ## Verification

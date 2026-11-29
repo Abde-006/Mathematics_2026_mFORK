@@ -1,6 +1,6 @@
 # Problem 4. Powers and Oscillation
 
-## Problem statement
+## Restatement of the problem
 
 Analyze
 
@@ -10,6 +10,10 @@ $$
 (-1)^n,\qquad
 \frac{(-1)^n}{n}.
 $$
+
+For each sequence, describe its behavior and justify whether it converges to $0$, diverges to $+\infty$, or oscillates without a limit.
+
+## Worked solution
 
 ## Named quantities
 

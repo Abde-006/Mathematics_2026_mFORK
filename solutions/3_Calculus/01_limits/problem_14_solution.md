@@ -1,14 +1,16 @@
 # Problem 14. A $0/0$ Limit with Trigonometry
 
-## Problem statement
+## Restatement of the problem
 
-Compute
+Given
 
 $$
 \lim_{x\to0}\frac{1-\cos x}{x^2}
 $$
 
-without l'Hôpital's rule.
+compute the limit without l'Hôpital's rule. Use the trigonometric identity $1-\cos x=2\sin^2(x/2)$ and the fundamental sine limit to obtain the result.
+
+## Worked solution
 
 ## Named quantities
 

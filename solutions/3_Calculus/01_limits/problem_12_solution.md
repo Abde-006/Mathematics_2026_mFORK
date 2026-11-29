@@ -1,12 +1,16 @@
 # Problem 12. Exponential Function Limit
 
-## Problem statement
+## Restatement of the problem
 
-Compute
+Given
 
 $$
 \lim_{x\to0}(1+3x)^{1/x}.
 $$
+
+compute the limit, connect the result with the classical limit $\lim_{u\to0}(1+u)^{1/u}=e$ from Exercise 5, and show the required transformation.
+
+## Worked solution
 
 ## Named quantities
 

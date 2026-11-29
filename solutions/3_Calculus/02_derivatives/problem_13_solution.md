@@ -8,7 +8,7 @@ $$
 f(x)=e^{\sin(x^2)},
 $$
 
-identify all layers and compute $f'(x)$.
+first list the composition layers $x\longrightarrow x^2\longrightarrow \sin(x^2)\longrightarrow e^{\sin(x^2)}$, compute $f'(x)$, and explain why differentiation proceeds through those layers in the reverse order.
 
 ## Named quantities
 
@@ -38,20 +38,21 @@ $$
 
 ## Step 2 - Differentiate each layer
 
-Starting from the outer exponential,
+Applying the exponential chain rule to $u_3=e^{u_2}$ with $u_2=\sin(u_1)$ and then the sine chain rule to $\sin(u_1)$ with $u_1=x^2$ gives
 
 $$
-\frac d{dx}e^{\sin(x^2)}
-=e^{\sin(x^2)}\cos(x^2)\frac d{dx}(x^2).
+\frac{d}{dx}e^{\sin(x^2)}
+=e^{\sin(x^2)}\frac{d}{dx}\sin(x^2)
+=e^{\sin(x^2)}\cos(x^2)\frac{d}{dx}(x^2).
 $$
 
-Then
+Differentiating the innermost layer $u_1=x^2$ by the power rule gives
 
 $$
-\frac d{dx}(x^2)=2x.
+\frac{du_1}{dx}=\frac{d}{dx}(x^2)=2x.
 $$
 
-Therefore
+Substituting $\frac{du_1}{dx}=2x$ gives
 
 $$
 f'(x)=e^{\sin(x^2)}\cos(x^2)(2x).

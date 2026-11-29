@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480" role="img" aria-labelledby="title desc">
+<title id="title">Ellipse x squared over 25 plus y squared over 9 equals 1</title>
+<desc id="desc">Ellipse centered at the origin with horizontal vertices plus or minus 5 and vertical vertices plus or minus 3.</desc>
+<rect width="640" height="480" fill="#fff"/>
+<style>.ax{stroke:#334155;stroke-width:1.5}.lbl{font-family:Arial,sans-serif;font-size:14px;fill:#334155}.ttl{font-family:Arial,sans-serif;font-size:18px;font-weight:700;fill:#0f172a}</style>
+<text x="320" y="32" class="ttl" text-anchor="middle">Ellipse: horizontal semiaxis 5, vertical semiaxis 3</text>
+<line x1="40" y1="240" x2="600" y2="240" class="ax"/><line x1="320" y1="55" x2="320" y2="430" class="ax"/>
+<ellipse cx="320" cy="240" rx="220" ry="132" fill="#eff6ff" stroke="#2563eb" stroke-width="4"/>
+<circle cx="100" cy="240" r="4" fill="#dc2626"/><circle cx="540" cy="240" r="4" fill="#dc2626"/>
+<circle cx="320" cy="108" r="4" fill="#dc2626"/><circle cx="320" cy="372" r="4" fill="#dc2626"/>
+<text x="100" y="263" class="lbl" text-anchor="middle">(-5,0)</text><text x="540" y="263" class="lbl" text-anchor="middle">(5,0)</text>
+<text x="330" y="103" class="lbl">(0,3)</text><text x="330" y="388" class="lbl">(0,-3)</text>
+<text x="600" y="260" class="lbl">x</text><text x="332" y="68" class="lbl">y</text>
+</svg>

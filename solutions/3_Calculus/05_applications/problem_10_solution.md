@@ -1,44 +1,51 @@
 # Problem 10. A Cable Through Water and Land
 
-Point $A$ lies on one bank of a river of width $100$ m, while point $B$ lies on the other bank $500$ m along the bank from the point directly opposite $A$. Cable costs twice as much per meter underwater as on land. Find the cable exit point that minimizes cost.
+## Question
 
-## Quantities
+Point $A$ lies on one bank of a river of width $100\,\mathrm{m}$, and point $B$ lies on the other bank, $500\,\mathrm{m}$ along the bank from the point directly opposite $A$. The cost per meter of laying cable underwater is twice the cost per meter of laying cable on land.
 
-Let $k>0$ be the land cost in currency units per meter, $P$ the point where the cable comes out of the water, and $x$ the horizontal distance from the point directly opposite $A$ to $P$, measured in meters.
+1. Build a cost function depending on the point where the cable comes out of the water.
+2. Determine the feasible domain of this function.
+3. Find the exit point that minimizes the total cost.
 
-The underwater length forms a right triangle with legs $x$ and $100$. The remaining land distance is $500-x$.
+## Solution
 
-## Step 1 - Build the cost function
+### Quantities
 
-The Pythagorean theorem gives the underwater length
+Let $k>0$ be the land cost in currency units per meter, $P$ the point where the cable comes out of the water, and $x$ the distance along the opposite bank from the point directly opposite $A$ to $P$, measured in meters.
+
+The underwater segment forms the hypotenuse of a right triangle with perpendicular legs $100\,\mathrm{m}$ (river width) and $x\,\mathrm{m}$. The remaining straight segment along the bank from $P$ to $B$ has length $(500-x)\,\mathrm{m}$.
+
+### Step 1 - Build the cost function
+
+By the Pythagorean theorem, the underwater cable length is
 
 $$
-d_w=\sqrt{x^2+100^2}.
+d_w=\sqrt{x^2+100^2}=\sqrt{x^2+10000}.
 $$
 
-It applies because the river crossing has perpendicular components $100$ and $x$. Underwater cost is twice land cost, so
+Because underwater cable costs $2k$ per meter and land cable costs $k$ per meter, the total cost as a function of $x$ is
 
 $$
 C(x)=2k\sqrt{x^2+10000}+k(500-x).
 $$
 
-## Step 2 - Determine the domain
+### Step 2 - Determine the domain
 
-The exit point can range from the point directly opposite $A$ to the shore position opposite $B$:
+The exit point $P$ can lie anywhere between the point directly opposite $A$ ($x=0$) and the destination $B$ ($x=500$). Thus the feasible interval is
 
 $$
 0\le x\le500.
 $$
 
-The positive factor $k$ scales cost but does not change the minimizing location.
+Going past $B$ ($x>500$) or backward away from $B$ ($x<0$) would strictly increase both the underwater and land distances, so the minimum must occur on $[0,500]$. The positive factor $k$ scales the cost without changing the minimizing value of $x$.
 
-## Step 3 - Find the critical point
+### Step 3 - Find the critical point
 
 At an interior minimum, the derivative of $C(x)$ is zero. Factoring $k$ and differentiating,
 
 $$
-C'(x)
-=k\left(\frac{2x}{\sqrt{x^2+10000}}-1\right).
+C'(x)=k\left(\frac{2x}{\sqrt{x^2+10000}}-1\right).
 $$
 
 Setting $C'(x)=0$ gives
@@ -47,7 +54,7 @@ $$
 \frac{2x}{\sqrt{x^2+10000}}=1.
 $$
 
-For $x\ge0$, both sides are nonnegative, so squaring preserves this condition:
+For $x\ge0$, both sides are nonnegative, so squaring preserves equivalence:
 
 $$
 \begin{aligned}
@@ -57,18 +64,17 @@ x&=\frac{100}{\sqrt3}\approx57.735.
 \end{aligned}
 $$
 
-The negative solution is outside the domain.
+The negative root is outside the feasible domain $[0,500]$.
 
-## Step 4 - Verify the minimum
+### Step 4 - Verify the minimum
 
 The second derivative is
 
 $$
-C''(x)
-=k\frac{20000}{(x^2+10000)^{3/2}}>0
+C''(x)=k\frac{20000}{(x^2+10000)^{3/2}}>0
 $$
 
-for $0\le x\le500$. A positive second derivative proves strict convexity, so the critical point is the minimum.
+for $0\le x\le500$. A positive second derivative proves strict convexity on $[0,500]$, so the critical point is the global minimum.
 
 For an independent endpoint comparison,
 
@@ -79,7 +85,7 @@ $$
 and
 
 $$
-C(500)=k(2\sqrt{260000})\approx1019.804k.
+C(500)=k\left(2\sqrt{260000}\right)\approx1019.804k.
 $$
 
 At $x=100/\sqrt3$,
@@ -92,20 +98,24 @@ C\left(\frac{100}{\sqrt3}\right)
 \end{aligned}
 $$
 
-which is below both endpoint costs.
+which is strictly less than both endpoint costs.
 
-## Interpretation
+### Interpretation
 
-The cable exits the water about $57.735$ m along the bank from the point directly opposite $A$, so it uses less expensive land for the remaining
-
-$$
-500-\frac{100}{\sqrt3}\approx442.265\ \mathrm{m}.
-$$
-
-## Final answer
-
-The minimizing exit distance is
+The cable exits the water about $57.735\,\mathrm{m}$ along the bank from the point directly opposite $A$, leaving
 
 $$
-\frac{100}{\sqrt3}\,\mathrm{m}\approx57.735\,\mathrm{m}.
+500-\frac{100}{\sqrt3}\approx442.265\,\mathrm{m}
+$$
+
+to run on the less expensive land segment.
+
+### Final answer
+
+1. Cost function: $C(x)=2k\sqrt{x^2+10000}+k(500-x)$, where $k>0$ is the land cost per meter.
+2. Feasible domain: $0\le x\le500$ (in meters).
+3. Cost-minimizing exit distance from the point directly opposite $A$:
+
+$$
+x=\frac{100}{\sqrt3}\,\mathrm{m}\approx57.735\,\mathrm{m}.
 $$

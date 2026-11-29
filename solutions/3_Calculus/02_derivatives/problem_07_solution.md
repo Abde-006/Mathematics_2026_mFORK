@@ -8,7 +8,7 @@ $$
 f(x)=\sin(x^2+1),
 $$
 
-compute $f'(x)$ and determine the sign of $f'(0)$.
+compute $f'(x)$, explicitly identifying the outer function, the inner function, and the derivative of the inner function. Finally, determine the sign of $f'(0)$.
 
 ## Named quantities
 
@@ -17,19 +17,15 @@ compute $f'(x)$ and determine the sign of $f'(0)$.
 
 ## Step 1 - Differentiate the inner function
 
-**Chain rule.**
-
-$$
-f'(x)=g'(u(x))u'(x).
-$$
-
-Here $d(\sin u)/du=\cos u$.
+By the power and constant rules, the inner polynomial $u(x)=x^2+1$ has derivative
 
 $$
 u'(x)=2x.
 $$
 
 ## Step 2 - Differentiate the outer function
+
+**Derivative of sine.** The outer function $g(u)=\sin u$ has derivative $g'(u)=\cos u$, giving the rate of change with respect to the intermediate variable $u$:
 
 $$
 g'(u)=\cos u.
@@ -43,8 +39,10 @@ $$
 
 ## Step 3 - Apply the chain rule
 
+**Chain rule.** For a composite function $f(x)=g(u(x))$, $f'(x)=g'(u(x))u'(x)$ multiplies the outer derivative evaluated at $u(x)$ by the inner derivative $u'(x)$. It applies here because $\sin(x^2+1)$ composes $g(u)=\sin u$ with $u(x)=x^2+1$:
+
 $$
-f'(x)=\cos(x^2+1)\cdot2x=2x\cos(x^2+1).
+f'(x)=\cos(x^2+1)\cdot 2x=2x\cos(x^2+1).
 $$
 
 ## Step 4 - Determine the sign at zero

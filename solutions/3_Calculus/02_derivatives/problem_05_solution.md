@@ -8,7 +8,7 @@ $$
 f(x)=(3x^2-2x+1)^5,
 $$
 
-identify the inner and outer functions and compute $f'(x)$.
+identify the inner and outer functions, compute the derivatives of both layers, combine them using the chain rule to find $f'(x)$, and explain the origin of the additional chain-rule factor.
 
 ## Named quantities
 

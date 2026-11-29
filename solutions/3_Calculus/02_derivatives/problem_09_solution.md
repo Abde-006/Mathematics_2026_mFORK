@@ -8,7 +8,7 @@ $$
 f(x)=\ln(x^2+1),
 $$
 
-compute $f'(x)$ and determine its sign for $x<0$, $x=0$, and $x>0$.
+compute $f'(x)$, determine its sign for $x<0$, $x=0$, and $x>0$, and describe qualitatively how the function behaves around zero.
 
 ## Named quantities
 
@@ -17,17 +17,16 @@ compute $f'(x)$ and determine its sign for $x<0$, $x=0$, and $x>0$.
 
 ## Step 1 - Apply the chain rule
 
-**Logarithmic chain rule.**
+**Logarithmic chain rule.** For a positive differentiable function $u(x)$, $\frac{d}{dx}\ln u=\frac{1}{u}\frac{du}{dx}$ multiplies the outer derivative $\frac{1}{u}$ of $\ln u$ by the inner rate of change $\frac{du}{dx}$. It applies here because $u=x^2+1\ge 1>0$ for all real $x$:
 
 $$
-\frac d{dx}\ln u=\frac1u\frac{du}{dx}.
+\frac{d}{dx}\ln u=\frac{1}{u}\frac{du}{dx}.
 $$
 
-The inner derivative is $du/dx=2x$.
+The inner derivative is $\frac{du}{dx}=2x$, so substituting $u=x^2+1$ and $\frac{du}{dx}=2x$ gives
 
 $$
-f'(x)=\frac1{x^2+1}(2x)
-=\frac{2x}{x^2+1}.
+f'(x)=\frac{1}{x^2+1}(2x)=\frac{2x}{x^2+1}.
 $$
 
 ## Step 2 - Determine the sign

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="480" viewBox="0 0 860 480" role="img" aria-labelledby="title desc">
+<title id="title">Circular and hyperbolic paraboloids</title>
+<desc id="desc">Left: upward bowl z equals x squared plus y squared. Right: saddle z equals x squared minus y squared.</desc>
+<rect width="860" height="480" fill="#fff"/>
+<style>.ax{stroke:#334155;stroke-width:1.5}.lbl{font-family:Arial,sans-serif;font-size:14px;fill:#334155}.ttl{font-family:Arial,sans-serif;font-size:18px;font-weight:700;fill:#0f172a}</style>
+<text x="215" y="32" class="ttl" text-anchor="middle">z=x^2+y^2: circular bowl</text>
+<ellipse cx="215" cy="350" rx="150" ry="55" fill="#eff6ff" stroke="#2563eb" stroke-width="3"/>
+<ellipse cx="215" cy="315" rx="105" ry="38" fill="none" stroke="#60a5fa" stroke-width="2"/>
+<ellipse cx="215" cy="290" rx="60" ry="22" fill="none" stroke="#60a5fa" stroke-width="2"/>
+<line x1="215" y1="380" x2="215" y2="95" class="ax"/><line x1="40" y1="350" x2="390" y2="350" class="ax"/>
+<path d="M65 350 Q215 205 365 350" fill="none" stroke="#2563eb" stroke-width="4"/>
+<text x="215" y="438" class="lbl" text-anchor="middle">bowl: both vertical sections open upward</text>
+<text x="645" y="32" class="ttl" text-anchor="middle">z=x^2-y^2: saddle</text>
+<path d="M495 350 Q645 250 795 350" fill="#eff6ff" stroke="#2563eb" stroke-width="3"/>
+<path d="M645 95 C610 210 610 310 645 410 C680 310 680 210 645 95 Z" fill="#eff6ff" fill-opacity=".55" stroke="#2563eb" stroke-width="3"/>
+<line x1="645" y1="410" x2="645" y2="95" class="ax"/><line x1="495" y1="350" x2="795" y2="350" class="ax"/>
+<line x1="495" y1="410" x2="795" y2="290" stroke="#64748b" stroke-width="2" stroke-dasharray="6,5"/>
+<line x1="495" y1="290" x2="795" y2="410" stroke="#64748b" stroke-width="2" stroke-dasharray="6,5"/>
+<text x="645" y="438" class="lbl" text-anchor="middle">saddle: vertical sections open oppositely</text>
+</svg>

@@ -1,8 +1,8 @@
 # Solution 14 - Cone and Cylinder
 
-## Problem statement
+## Restatement of the problem
 
-Compare
+Given
 
 $$
 x^2+y^2=z^2
@@ -14,7 +14,9 @@ $$
 x^2+y^2=4.
 $$
 
-For each surface, describe the cross-sections $z=c$, $x=0$, and $y=0$, and explain the difference in horizontal radii.
+For each surface, describe the cross-sections $z=c$, $x=0$, and $y=0$, make a sketch of both surfaces, and explain why the horizontal radius depends on $z$ for the cone but remains constant for the cylinder.
+
+## Worked solution
 
 ## Lettered quantities
 
@@ -131,6 +133,8 @@ For the cone, the squared horizontal radius is $c^2$, so $r=|c|$. For the cylind
 ## Geometric interpretation
 
 The cone's radius varies because $z$ appears in the radial equation. The cylinder's radius is constant because $z$ does not appear at all.
+
+![Sketches of the double cone and circular cylinder](figures/exercise_14_cone_cylinder.svg)
 
 ## Final answer
 

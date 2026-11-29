@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="460" viewBox="0 0 960 460" role="img" aria-labelledby="title desc">
+<title id="title">Four canonical second-degree curves</title>
+<desc id="desc">Circle, ellipse, right-opening parabola, and right-left hyperbola with their principal axes.</desc>
+<rect width="960" height="460" fill="#fff"/>
+<style>.ax{stroke:#334155;stroke-width:1.5}.grid{stroke:#e2e8f0}.lbl{font-family:Arial,sans-serif;font-size:13px;fill:#334155}.ttl{font-family:Arial,sans-serif;font-size:16px;font-weight:700;fill:#0f172a}.curve{fill:none;stroke:#2563eb;stroke-width:3}</style>
+<g transform="translate(0,0)">
+<text x="120" y="28" class="ttl" text-anchor="middle">Circle: radius 3</text>
+<line x1="20" y1="205" x2="220" y2="205" class="ax"/><line x1="120" y1="75" x2="120" y2="405" class="ax"/>
+<circle cx="120" cy="205" r="90" class="curve"/>
+<text x="120" y="435" class="lbl" text-anchor="middle">x</text><text x="8" y="205" class="lbl">y</text>
+</g>
+<g transform="translate(240,0)">
+<text x="120" y="28" class="ttl" text-anchor="middle">Ellipse: 4 by 3</text>
+<line x1="20" y1="205" x2="220" y2="205" class="ax"/><line x1="120" y1="75" x2="120" y2="405" class="ax"/>
+<ellipse cx="120" cy="205" rx="120" ry="90" class="curve"/>
+<text x="120" y="435" class="lbl" text-anchor="middle">x</text><text x="8" y="205" class="lbl">y</text>
+</g>
+<g transform="translate(480,0)">
+<text x="120" y="28" class="ttl" text-anchor="middle">Parabola: y^2=8x</text>
+<line x1="20" y1="205" x2="220" y2="205" class="ax"/><line x1="120" y1="75" x2="120" y2="405" class="ax"/>
+<path d="M120 205 C145 125 185 105 220 205 C185 305 145 285 120 205 Z" class="curve" transform="translate(-20,0) scale(.85,1)"/>
+<text x="120" y="435" class="lbl" text-anchor="middle">x</text><text x="8" y="205" class="lbl">y</text>
+</g>
+<g transform="translate(720,0)">
+<text x="120" y="28" class="ttl" text-anchor="middle">Hyperbola: left-right</text>
+<line x1="20" y1="205" x2="220" y2="205" class="ax"/><line x1="120" y1="75" x2="120" y2="405" class="ax"/>
+<line x1="20" y1="335" x2="220" y2="75" stroke="#64748b" stroke-width="1.5" stroke-dasharray="6,5"/>
+<line x1="20" y1="75" x2="220" y2="335" stroke="#64748b" stroke-width="1.5" stroke-dasharray="6,5"/>
+<path d="M150 205 C155 145 185 105 205 75 C185 105 155 145 150 205 C155 265 185 305 205 335 C185 305 155 265 150 205 Z" class="curve"/>
+<path d="M90 205 C85 145 55 105 35 75 C55 105 85 145 90 205 C85 265 55 305 35 335 C55 305 85 265 90 205 Z" class="curve"/>
+<text x="120" y="435" class="lbl" text-anchor="middle">x</text><text x="8" y="205" class="lbl">y</text>
+</g>
+</svg>

@@ -1,12 +1,16 @@
 # Problem 3. A Square Root and Removing an Indeterminate Form
 
-## Problem statement
+## Restatement of the problem
 
-Compute
+Given
 
 $$
 \lim_{n\to\infty}\left(\sqrt{n^2+5n}-n\right).
 $$
+
+compute the limit using the conjugate expression and explain why the conjugate removes the indeterminate form.
+
+## Worked solution
 
 ## Named quantities
 

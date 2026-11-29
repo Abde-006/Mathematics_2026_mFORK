@@ -1,12 +1,20 @@
 # Problem 3. A Box Made from Cardboard
 
-From a $30\,\mathrm{cm}\times40\,\mathrm{cm}$ sheet, squares of side length $x$ are cut from the corners and the edges are folded up to form an open box. Find the value of $x$ that maximizes the volume.
+## Question
 
-## Quantities
+From a $30\,\mathrm{cm}\times40\,\mathrm{cm}$ rectangular sheet of cardboard, squares of side length $x$ are cut from all four corners and the edges are folded up to form an open box.
 
-Let $x$ be the side length of each cutout and the resulting height, $L$ the folded length, $W$ the folded width, and $V$ the volume. These quantities are measured in centimeters or cubic centimeters.
+1. Write the volume of the box as a function of $x$.
+2. Determine the physically meaningful domain of this function.
+3. Find the value of $x$ for which the volume is greatest.
 
-## Step 1 - Build the volume function
+## Solution
+
+### Quantities
+
+Let $x$ be the side length of each corner cutout and the resulting box height, $L$ the folded length, $W$ the folded width, and $V$ the volume. These quantities are measured in centimeters or cubic centimeters.
+
+### Step 1 - Build the volume function
 
 Cutting $x$ from each end reduces the original length and width:
 
@@ -25,21 +33,21 @@ V(x)
 \end{aligned}
 $$
 
-## Step 2 - Determine the physical domain
+### Step 2 - Determine the physical domain
 
-The dimensions must remain positive. Thus
+The dimensions must remain positive:
 
 $$
 40-2x>0,\qquad 30-2x>0,\qquad x>0.
 $$
 
-The most restrictive inequality is $30-2x>0$, so
+The most restrictive upper bound comes from $30-2x>0$, which requires $x<15$. Therefore the physically meaningful domain is
 
 $$
 0<x<15.
 $$
 
-## Step 3 - Find the critical points
+### Step 3 - Find the critical points
 
 For an interior maximum of a differentiable function, solve $V'(x)=0$. Differentiating gives
 
@@ -70,7 +78,7 @@ $$
 
 Only $x_1$ belongs to $(0,15)$.
 
-## Step 4 - Verify the maximum
+### Step 4 - Verify the maximum
 
 The second derivative classifies the interior critical point:
 
@@ -89,7 +97,7 @@ $$
 
 so the remaining interior critical point gives the greatest volume.
 
-## Verification and interpretation
+### Verification and interpretation
 
 The maximizing dimensions are approximately
 
@@ -107,9 +115,11 @@ $$
 H=5.657\,\mathrm{cm}.
 $$
 
-## Final answer
+### Final answer
 
-The maximum-volume cutout is
+- Volume function: $V(x)=x(40-2x)(30-2x)=4x^3-140x^2+1200x\,\mathrm{cm}^3$.
+- Physically meaningful domain: $0<x<15$ (in centimeters).
+- Maximum-volume cutout:
 
 $$
 x=\frac{35-5\sqrt{13}}{3}\,\mathrm{cm}\approx5.657\,\mathrm{cm}.

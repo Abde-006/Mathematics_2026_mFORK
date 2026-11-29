@@ -1,14 +1,16 @@
 # Solution 4 - Parabola
 
-## Problem statement
+## Restatement of the problem
 
-For
+Given
 
 $$
 y^2=12x,
 $$
 
-identify the vertex, axis of symmetry, and opening direction. Find the points with $x=3$ and describe a sketch.
+identify the vertex, axis of symmetry, and opening direction. Find the points with $x=3$ and use them to make a sketch of the parabola.
+
+## Worked solution
 
 ## Lettered quantities
 
@@ -76,6 +78,8 @@ Both points therefore lie on the curve, and their symmetric heights confirm the 
 ## Geometric interpretation
 
 The parabola has its narrow endpoint at the origin and widens as $x$ increases. The two points $(3,\pm6)$ show the separation of the branches at $x=3$.
+
+![Right-opening parabola $y^2=12x$](figures/exercise_04_parabola.svg)
 
 ## Final answer
 

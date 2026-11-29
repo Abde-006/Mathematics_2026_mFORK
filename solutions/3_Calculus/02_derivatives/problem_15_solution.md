@@ -2,7 +2,7 @@
 
 ## Problem statement
 
-Choose a function and a point $x_0$ where the derivative exists. Compute $f'(x_0)$ exactly, then evaluate the difference quotient for $h=1$, $0.1$, and $0.01$. Compare the values with $f'(x_0)$.
+Choose one function from the problem set and a point $x_0$ where the derivative exists. Compute $f'(x_0)$ exactly, evaluate the difference quotient $\frac{f(x_0+h)-f(x_0)}{h}$ for $h=1$, $0.1$, and $0.01$, compare these three values with $f'(x_0)$, and explain why observing convergence toward one number is consistent with the definition of the derivative while three finite quotient values cannot replace a limit proof.
 
 ## Named quantities
 
@@ -12,10 +12,10 @@ Choose a function and a point $x_0$ where the derivative exists. Compute $f'(x_0
 
 ## Step 1 - Compute the exact derivative
 
-**Power-rule check.**
+**Power rule.** For $f(x)=x^r$, $f'(x)=rx^{r-1}$ gives the exact instantaneous rate of change; here $r=2$:
 
 $$
-\frac d{dx}(x^2)=2x.
+\frac{d}{dx}(x^2)=2x.
 $$
 
 At $x_0=2$,
@@ -58,7 +58,7 @@ $$
 
 ## Interpretation
 
-The difference quotient represents the secant slope. As $h$ shrinks, the secant slope approaches the tangent slope $4$. Three numerical values suggest this behavior but do not replace the limit argument.
+The difference quotient represents the secant slope over $[x_0,x_0+h]$. As $h$ shrinks through $1$, $0.1$, and $0.01$, the secant slopes $5$, $4.1$, and $4.01$ approach $4$, which is consistent with $f'(2)=4$. However, three discrete positive samples cannot replace a limit proof: a limit requires $D(h)$ to stay arbitrarily close to $4$ for all sufficiently small nonzero $h$ on both sides ($h>0$ and $h<0$), whereas finitely many sample values could match a function that jumps, oscillates, or behaves differently at smaller or negative $h$.
 
 ## Final answer
 

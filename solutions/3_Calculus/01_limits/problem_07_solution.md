@@ -1,12 +1,16 @@
 # Problem 7. Limit at a Point and Canceling a Factor
 
-## Problem statement
+## Restatement of the problem
 
-Compute
+Given
 
 $$
 \lim_{x\to3}\frac{x^2-4x+3}{x-3}.
 $$
+
+compute the limit and explain why the value $f(3)$ is not needed: the limit depends on values of $x$ near $3$, not the value at $3$ itself.
+
+## Worked solution
 
 ## Named quantities
 

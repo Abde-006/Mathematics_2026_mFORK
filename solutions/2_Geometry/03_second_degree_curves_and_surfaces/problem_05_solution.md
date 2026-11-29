@@ -1,14 +1,16 @@
 # Solution 5 - Hyperbola and Asymptotes
 
-## Problem statement
+## Restatement of the problem
 
-For
+Given
 
 $$
 \frac{x^2}{16}-\frac{y^2}{9}=1,
 $$
 
-find the $x$-axis intercepts and asymptotes, and describe a sketch.
+find the $x$-axis intercepts and asymptotes, make a sketch showing the vertices and asymptotes, and explain why the asymptotes describe the behavior far from the center.
+
+## Worked solution
 
 ## Lettered quantities
 
@@ -90,6 +92,8 @@ At $(-4,0)$, the same calculation is obtained. No $y$-axis point satisfies the e
 ## Geometric interpretation
 
 The two branches open left and right. They meet no $y$-axis point and approach the diagonal lines as their distance from the center becomes large.
+
+![Hyperbola with vertices and asymptotes](figures/exercise_05_hyperbola.svg)
 
 ## Final answer
 

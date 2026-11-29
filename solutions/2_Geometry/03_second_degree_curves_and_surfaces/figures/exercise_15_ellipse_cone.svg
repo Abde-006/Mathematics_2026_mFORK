@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="500" viewBox="0 0 860 500" role="img" aria-labelledby="title desc">
+<title id="title">Shifted ellipse and elliptic double cone</title>
+<desc id="desc">Left: ellipse centered at 1 minus 2 with horizontal semiaxis 3 and vertical semiaxis 2. Right: elliptic cone with wider y sections.</desc>
+<rect width="860" height="500" fill="#fff"/>
+<style>.ax{stroke:#334155;stroke-width:1.5}.lbl{font-family:Arial,sans-serif;font-size:14px;fill:#334155}.ttl{font-family:Arial,sans-serif;font-size:18px;font-weight:700;fill:#0f172a}</style>
+<text x="215" y="32" class="ttl" text-anchor="middle">Shifted ellipse</text>
+<line x1="40" y1="260" x2="390" y2="260" class="ax"/><line x1="215" y1="60" x2="215" y2="450" class="ax"/>
+<ellipse cx="215" cy="260" rx="150" ry="100" fill="#eff6ff" stroke="#2563eb" stroke-width="4" transform="translate(5 -35)"/>
+<circle cx="220" cy="225" r="5" fill="#dc2626"/>
+<text x="220" y="215" class="lbl" text-anchor="middle">(1,-2)</text>
+<text x="70" y="248" class="lbl">(-2,-2)</text><text x="360" y="248" class="lbl">(4,-2)</text>
+<text x="228" y="125" class="lbl">(1,0)</text><text x="228" y="355" class="lbl">(1,-4)</text>
+<text x="215" y="480" class="lbl" text-anchor="middle">a=3 horizontally, b=2 vertically</text>
+<text x="645" y="32" class="ttl" text-anchor="middle">Elliptic double cone 4x^2+y^2=z^2</text>
+<line x1="645" y1="60" x2="645" y2="450" class="ax"/><line x1="470" y1="255" x2="820" y2="255" class="ax"/>
+<ellipse cx="645" cy="255" rx="14" ry="14" fill="#dc2626" fill-opacity=".15" stroke="#dc2626" stroke-width="2"/>
+<ellipse cx="645" cy="120" rx="70" ry="110" fill="#eff6ff" fill-opacity=".55" stroke="#2563eb" stroke-width="3"/>
+<ellipse cx="645" cy="390" rx="70" ry="110" fill="#eff6ff" fill-opacity=".55" stroke="#2563eb" stroke-width="3"/>
+<path d="M645 255 L575 120 L645 255 L715 120" fill="none" stroke="#2563eb" stroke-width="3"/>
+<path d="M645 255 L575 390 L645 255 L715 390" fill="none" stroke="#2563eb" stroke-width="3"/>
+<text x="645" y="480" class="lbl" text-anchor="middle">at z=c: x-semiaxis |c|/2, y-semiaxis |c|</text>
+</svg>

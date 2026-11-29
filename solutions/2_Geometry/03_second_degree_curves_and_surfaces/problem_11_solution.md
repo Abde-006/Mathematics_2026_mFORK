@@ -102,6 +102,8 @@ For the second surface, substituting $c=0$ requires $x^2+y^2=-1$, an impossible 
 
 The first equation describes a one-sheet hyperboloid: every horizontal plane cuts it, and the horizontal radius first decreases to a minimum then increases. The second equation describes a two-sheet hyperboloid: the origin plane and nearby planes miss it entirely, while planes farther out cut circular sections.
 
+![Qualitative sketches of the one-sheet and two-sheet hyperboloids](figures/exercise_11_hyperboloids.svg)
+
 ## Final answer
 
 For $x^2+y^2-z^2=1$, the section radius is $\sqrt{1+c^2}$ for every $c$.

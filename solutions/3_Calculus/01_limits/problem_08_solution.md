@@ -1,14 +1,16 @@
 # Problem 8. A Square Root in a Function Limit
 
-## Problem statement
+## Restatement of the problem
 
-Compute
+Given
 
 $$
 \lim_{x\to4}\frac{\sqrt{x}-2}{x-4}
 $$
 
-by rationalizing the numerator.
+compute the limit by rationalizing the numerator and compare this conjugate method with the conjugate transformation used in Exercise 3.
+
+## Worked solution
 
 ## Named quantities
 

@@ -1,14 +1,16 @@
 # Problem 9. One-Sided Limits and an Asymptote
 
-## Problem statement
+## Restatement of the problem
 
-For
+Given
 
 $$
 f(x)=\frac1{x-2},
 $$
 
-analyze the left-hand and right-hand limits as $x\to2$, determine whether the two-sided limit exists, and identify the vertical asymptote.
+analyze the left-hand and right-hand limits as $x\to2$, determine whether the two-sided limit exists, interpret the result geometrically on a graph, and identify the vertical asymptote.
+
+## Worked solution
 
 ## Named quantities
 
@@ -45,6 +47,8 @@ At $x=1.999$, $f(x)=1/(-0.001)=-1000$. At $x=2.001$, $f(x)=1/0.001=1000$. The si
 ## Interpretation
 
 The line $x=2$ is a vertical asymptote. The left branch decreases without bound, while the right branch increases without bound.
+
+![Graph of $f(x)=1/(x-2)$ with vertical asymptote $x=2$](figures/exercise_09_vertical_asymptote.svg)
 
 ## Final answer
 

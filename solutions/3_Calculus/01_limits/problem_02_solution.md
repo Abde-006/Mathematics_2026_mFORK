@@ -1,14 +1,18 @@
 # Problem 2. Different Growth Rates
 
-## Problem statement
+## Restatement of the problem
 
-Compute
+Given
 
 $$
 \lim_{n\to\infty}\frac{3n+1}{n^2+4},
 \qquad
 \lim_{n\to\infty}\frac{2n^3-n}{5n^2+1}.
 $$
+
+compute both limits, compare the denominator-dominated and numerator-dominated cases, and formulate a general observation about polynomial degrees in the numerator and denominator.
+
+## Worked solution
 
 ## Named quantities
 

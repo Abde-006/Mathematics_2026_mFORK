@@ -1,12 +1,16 @@
 # Problem 5. The Classical Limit Leading to the Number $e$
 
-## Problem statement
+## Restatement of the problem
 
-Compute
+Given
 
 $$
 \lim_{n\to\infty}\left(1+\frac1n\right)^n.
 $$
+
+compute the limit, calculate several values for increasingly large $n$ (for example $n=1,10,100,1000$), compare the numerical observations with $e\approx2.718281828$, and explain why finite observations do not constitute a proof.
+
+## Worked solution
 
 ## Named quantities
 

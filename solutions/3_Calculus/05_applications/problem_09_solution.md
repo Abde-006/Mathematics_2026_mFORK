@@ -1,12 +1,21 @@
 # Problem 9. Minimizing the Material Used for a Can
 
-A closed cylinder has fixed volume $V$. Find the relation between its height $h$ and radius $r$ that minimizes total surface area.
+## Question
 
-## Quantities
+A closed cylinder has fixed volume $V$.
+
+1. Write the volume constraint.
+2. Eliminate one of the variables.
+3. Express the surface area as a function of the radius $r$.
+4. Find the relation between the height $h$ and the radius $r$ for which the material usage is minimal, and interpret the obtained relation geometrically.
+
+## Solution
+
+### Quantities
 
 Let $r>0$ be the radius, $h>0$ the height, $V>0$ the fixed volume, and $S$ the total surface area.
 
-## Step 1 - Write the volume constraint
+### Step 1 - Write the volume constraint and eliminate height
 
 The volume of a cylinder is base area times height:
 
@@ -14,15 +23,15 @@ $$
 V=\pi r^2h.
 $$
 
-Solving for $h$ gives
+Solving for $h$ eliminates $h$ in terms of $r$:
 
 $$
 h=\frac{V}{\pi r^2}.
 $$
 
-This constraint expresses height in terms of radius so that surface area has only one independent variable.
+This substitution reduces the surface area to a function of the single independent variable $r$.
 
-## Step 2 - Express surface area as a function of radius
+### Step 2 - Express surface area as a function of radius
 
 The closed cylinder has two circular ends and one curved side:
 
@@ -30,7 +39,7 @@ $$
 S=2\pi r^2+2\pi rh.
 $$
 
-Substitute $h=V/(\pi r^2)$:
+Substituting $h=V/(\pi r^2)$ gives
 
 $$
 \begin{aligned}
@@ -40,9 +49,9 @@ S(r)
 \end{aligned}
 $$
 
-## Step 3 - Find the minimizing radius
+### Step 3 - Find the minimizing radius
 
-An interior minimum of the differentiable function $S(r)$ can occur where $S'(r)=0$. Differentiating,
+An interior minimum of the differentiable function $S(r)$ on $r>0$ can occur where $S'(r)=0$. Differentiating,
 
 $$
 S'(r)=4\pi r-\frac{2V}{r^2}.
@@ -64,7 +73,7 @@ $$
 r=\left(\frac{V}{2\pi}\right)^{1/3}.
 $$
 
-## Step 4 - Verify the minimum and find the height
+### Step 4 - Verify the minimum and find the height
 
 The second derivative tests whether the critical point is concave upward:
 
@@ -74,7 +83,7 @@ $$
 
 for $r>0$ and $V>0$. Hence the critical radius gives a strict global minimum on $r>0$.
 
-The second volume relation $V=\pi r^2h$ is reused. From $r^3=V/(2\pi)$,
+Reusing the volume constraint $V=\pi r^2h$ together with $r^3=V/(2\pi)$ gives
 
 $$
 V=2\pi r^3.
@@ -91,7 +100,7 @@ h
 \end{aligned}
 $$
 
-## Verification
+### Verification
 
 The optimized height equals the diameter $2r$. Substitution into the volume constraint gives
 
@@ -101,10 +110,13 @@ $$
 
 which confirms consistency with the fixed volume.
 
-## Geometric interpretation
+### Geometric interpretation
 
-The minimum-material can has the same height as its diameter. A cross-section through its axis is a square.
+The minimum-material closed cylinder has the same height as its diameter ($h=2r$). A cross-section passing through its central axis is a square.
 
-## Final answer
+### Final answer
 
-The minimizing relation is $h=2r$.
+1. Volume constraint: $V=\pi r^2h$.
+2. Eliminated variable: $h=\dfrac{V}{\pi r^2}$.
+3. Surface area function: $S(r)=2\pi r^2+\dfrac{2V}{r}$ for $r>0$.
+4. Minimizing relation: $h=2r$ (the height equals the diameter).

@@ -1,8 +1,8 @@
 # Solution 15 - Recognition and Sketch Without a Given Name
 
-## Problem statement
+## Restatement of the problem
 
-Consider
+Given
 
 $$
 4x^2+9y^2-8x+36y+4=0
@@ -14,7 +14,9 @@ $$
 4x^2+y^2=z^2.
 $$
 
-For the first equation, reduce it to canonical form and give the curve's principal features and a sketch. For the second equation, analyze the cross-sections $z=c$, $x=0$, and $y=0$, using the different scales along the axes, and then identify and sketch the surface.
+For the first equation, reduce it to canonical form, recognize the curve, give its principal features, and make a sketch. For the second equation, analyze the cross-sections $z=c$, $x=0$, and $y=0$, pay attention to the different scales along the axes, identify the surface without starting from a memorized name, and make a sketch.
+
+## Worked solution
 
 ## Part 1 - Shifted ellipse
 
@@ -213,6 +215,8 @@ The horizontal-section formula directly satisfies $4x^2+y^2=c^2$.
 ## Geometric interpretation
 
 The first equation is a horizontally stretched ellipse shifted one unit right and two units down. The second is a vertically oriented cone with elliptical rather than circular horizontal sections: it is wider along $y$ than along $x$ at every height.
+
+![Ellipse sketch and elliptic cone sketch](figures/exercise_15_ellipse_cone.svg)
 
 ## Final answer
 

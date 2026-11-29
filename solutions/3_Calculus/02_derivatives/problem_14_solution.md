@@ -12,7 +12,7 @@ ax,&x<0.
 \end{cases}
 $$
 
-Determine values of $a$ for continuity and for agreement of one-sided derivatives.
+Determine for which values of $a$ the function is continuous at $x=0$, for which values the one-sided derivatives exist and agree, for which value of $a$ the function is differentiable at $x=0$, and explain why continuity alone is not sufficient for differentiability.
 
 ## Named quantities
 

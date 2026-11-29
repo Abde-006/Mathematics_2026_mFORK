@@ -8,7 +8,7 @@ $$
 f'(x)=\lim_{h\to0}\frac{f(x+h)-f(x)}h,
 $$
 
-find the derivative of $f(x)=x^2$ and compare it with the power rule.
+find the derivative of $f(x)=x^2$, compare the result with the power rule, and indicate exactly where the limit is used in the calculation.
 
 ## Named quantities
 
@@ -56,7 +56,7 @@ The power rule with $r=2$ gives $2x^{2-1}=2x$, matching the limit calculation.
 
 ## Interpretation
 
-The limit removes the increment $h$ from the difference quotient. The resulting number $2x$ is the instantaneous rate of change and tangent slope at $x$.
+The limit is used precisely in Step 3, after algebraic simplification of the difference quotient for $h\neq 0$ removes $h$ from the denominator: evaluating $\lim_{h\to 0}(2x+h)=2x$ passes from the average secant slope to the instantaneous tangent slope at $x$.
 
 ## Final answer
 

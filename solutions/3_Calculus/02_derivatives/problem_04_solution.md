@@ -8,7 +8,7 @@ $$
 f(x)=\frac{x^2+1}{x-1},
 $$
 
-determine the domain and simplify $f'(x)$.
+determine the domain, compute the derivative, simplify the result, and explain why the restriction $x\neq 1$ remains important after differentiating.
 
 ## Named quantities
 
@@ -53,7 +53,7 @@ At $x=2$, $f'(2)=(4-4-1)/(1)^2=-1$. A direct local estimate or termwise quotient
 
 ## Interpretation
 
-The quotient rule differentiates the numerator and denominator separately. The restriction $x\neq1$ remains important because the original function and derivative are not defined there.
+The quotient rule differentiates the numerator and denominator separately, assuming the denominator is nonzero. The restriction $x\neq 1$ remains excluded after differentiating both because the original function $f$ does not exist at $x=1$ (so no derivative can exist there) and because $(x-1)^2$ in the denominator of $f'(x)$ still vanishes at $x=1$.
 
 ## Final answer
 

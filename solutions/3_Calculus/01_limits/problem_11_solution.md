@@ -1,12 +1,16 @@
 # Problem 11. An $n$-th Root
 
-## Problem statement
+## Restatement of the problem
 
-Compute
+Given
 
 $$
 \lim_{n\to\infty}\sqrt[n]{5^n+2^n}.
 $$
+
+compute the limit and explain why the dominant exponential term $5^n$ controls the $n$-th root. Then explain how this differs from dominance in a quotient of polynomials.
+
+## Worked solution
 
 ## Named quantities
 

@@ -8,7 +8,7 @@ $$
 f(x)=x^2-3x+1,
 $$
 
-find the tangent line at the point with $x=2$.
+find the equation of the tangent line at the point with $x=2$. State the point of tangency, the derivative value $f'(2)$, and the tangent-line equation, and verify by substitution that the point lies on the line.
 
 ## Named quantities
 
@@ -25,6 +25,8 @@ $$
 Thus the point is $(2,-1)$.
 
 ## Step 2 - Find the derivative and slope
+
+**Power and sum rules.** Differentiating $f(x)=x^2-3x+1$ term by term using $\frac{d}{dx}(cx^r)=crx^{r-1}$ gives the instantaneous slope at any $x$:
 
 $$
 f'(x)=2x-3.
