@@ -8,7 +8,7 @@ $$
 a_n=\frac{4n^2-3n+1}{2n^2+5n-7},
 $$
 
-calculate values for increasingly large $n$, including $n=10,100,1000$, whose values are approximately $1.5267,1.9372,1.9937$. For the function
+calculate values for increasingly large $n$, including $n=10,100,1000$, whose values are approximately $1.5267,1.9373,1.9935$. For the function
 
 $$
 g(x)=\frac{x^2-4x+3}{x-3},
@@ -31,8 +31,8 @@ prepare a table with $x$ approaching $3$ from the left and right, including $x=2
 | $n$ | $a_n$ |
 |---:|---:|
 | $10$ | $(400-30+1)/(200+50-7)=371/243\approx1.5267$ |
-| $100$ | $(40000-300+1)/(20000+500-7)=39701/20493\approx1.9372$ |
-| $1000$ | $(4000000-3000+1)/(2000000+5000-7)=3997001/2004993\approx1.9937$ |
+| $100$ | $(40000-300+1)/(20000+500-7)=39701/20493\approx1.9373$ |
+| $1000$ | $(4000000-3000+1)/(2000000+5000-7)=3997001/2004993\approx1.9935$ |
 
 After division by $n^2$,
 

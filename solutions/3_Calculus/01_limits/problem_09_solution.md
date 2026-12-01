@@ -42,11 +42,11 @@ Because $L^-\neq L^+$, the two-sided limit does not exist.
 
 ## Verification
 
-At $x=1.999$, $f(x)=1/(-0.001)=-1000$. At $x=2.001$, $f(x)=1/0.001=1000$. The signs confirm the upward and downward behavior.
+At $x=1.999$, $f(x)=1/(-0.001)=-1000$. At $x=2.001$, $f(x)=1/0.001=1000$. The signs confirm that the left branch approaches $-\infty$, while the right branch approaches $+\infty$.
 
 ## Interpretation
 
-The line $x=2$ is a vertical asymptote. The left branch decreases without bound, while the right branch increases without bound.
+The line $x=2$ is a vertical asymptote. As $x$ increases on either side of $2$, the value of $f(x)$ decreases: the left branch decreases toward $-\infty$, and the right branch decreases from $+\infty$ toward $0$.
 
 ![Graph of $f(x)=1/(x-2)$ with vertical asymptote $x=2$](figures/exercise_09_vertical_asymptote.svg)
 

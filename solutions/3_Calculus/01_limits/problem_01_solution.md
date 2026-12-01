@@ -46,10 +46,10 @@ $$
 At $n=100$,
 
 $$
-\frac{40000-300+1}{20000+500-7}\approx1.9370,
+\frac{40000-300+1}{20000+500-7}\approx1.9373,
 $$
 
-and at $n=1000$ the quotient is approximately $1.9937$. These values approach $2$.
+and at $n=1000$ the quotient is approximately $1.9935$. These values approach $2$.
 
 ## Interpretation
 
